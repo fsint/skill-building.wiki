@@ -11,6 +11,8 @@ Semantic HTML5
 * [`<video>`](https://beta.familysearch.org/ask/learningViewer#/4) (enable `learningViewerPolymer` experiment; if course does not show up, try [searching](https://beta.familysearch.org/ask/landing) for a different course with a video)
 * [Form input and validation](https://beta.familysearch.org/ask/help#sendMessage)
 
+Picture Element and `scrset`
+
 ##CSS
 
 ##JavaScript
