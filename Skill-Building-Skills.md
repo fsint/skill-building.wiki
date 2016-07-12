@@ -17,6 +17,10 @@ Picture Element and `scrset`
 
 * [Creative project](https://intcreatorlds.github.io/picture.html)
 
+SVG
+
+* [Edit/Optimize SVG](https://beta.familysearch.org/ask/consultant2) (`fs:create` custom `<iron-icon>`)
+
 ##CSS
 
 ##JavaScript
