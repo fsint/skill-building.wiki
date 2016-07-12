@@ -15,7 +15,7 @@ Semantic HTML5
 
 Picture Element and `scrset`
 
-* [Creative project](file:///Users/intcreator/repos/intcreatorlds.github.io/picture.html)
+* [Creative project](https://intcreatorlds.github.io/picture.html)
 
 ##CSS
 
