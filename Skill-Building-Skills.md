@@ -1,4 +1,6 @@
-#Skills:
+#Skills
+
+The following is a list of my skills in different areas.  Click on the links to see demos.
 
 ##HTML
 
