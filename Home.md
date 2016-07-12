@@ -1,0 +1,16 @@
+#Skills:
+
+##HTML
+
+###Apprentice
+
+Semantic HTML5
+
+* [`<header>` and `<footer>`](http://intcreator.com/)
+* [`<progress>`](https://beta.familysearch.org/ask/mycases#/) (enable `myCasesAttachments` experiment)
+* [`<video>`](https://beta.familysearch.org/ask/learningViewer#/4) (enable `learningViewerPolymer` experiment; if course does not show up, try [searching](https://beta.familysearch.org/ask/landing) for a different course with a video)
+* [Form input and validation](https://beta.familysearch.org/ask/help#sendMessage)
+
+##CSS
+
+##JavaScript
