@@ -19,7 +19,9 @@ Picture Element and `scrset`
 
 SVG
 
+* [Inline SVG](https://beta.familysearch.org/ask/consultant2) (Create and view a lesson plan)
 * [Edit/Optimize SVG](https://beta.familysearch.org/ask/consultant2) (`fs:create` custom `<iron-icon>`)
+* [Everything else](https://intcreatorlds.github.io/svg.html)
 
 ##CSS
 
