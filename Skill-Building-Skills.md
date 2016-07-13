@@ -1,28 +1,26 @@
-#Skills
-
 The following is a list of my skills in different areas.  Click on the links to see demos.
 
-##HTML
+#HTML
 
-###Apprentice
+##Apprentice
 
-Semantic HTML5
+###Semantic HTML5
 
 * [`<header>` and `<footer>`](http://intcreator.com/)
 * [`<progress>`](https://beta.familysearch.org/ask/mycases#/) (enable `myCasesAttachments` experiment)
 * [`<video>`](https://beta.familysearch.org/ask/learningViewer#/4) (enable `learningViewerPolymer` experiment; if course does not show up, try [searching](https://beta.familysearch.org/ask/landing) for a different course with a video)
 * [Form input and validation](https://beta.familysearch.org/ask/help#sendMessage)
 
-Picture Element and `scrset`
+###Picture Element and `scrset`
 
 * [Creative project](https://intcreatorlds.github.io/picture.html)
 
-SVG
+###SVG
 
 * [Inline SVG](https://beta.familysearch.org/ask/consultant2) (Create and view a lesson plan)
 * [Edit/Optimize SVG](https://beta.familysearch.org/ask/consultant2) (`fs:create` custom `<iron-icon>`)
 * [Everything else](https://intcreatorlds.github.io/svg.html)
 
-##CSS
+#CSS
 
-##JavaScript
+#JavaScript
