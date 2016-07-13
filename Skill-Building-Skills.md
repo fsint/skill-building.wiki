@@ -25,6 +25,10 @@ The following is a list of my skills in different areas.  Click on the links to 
 
 * [Ambient light and geolocation](https://intcreatorlds.github.io/access.html)
 
-#CSS
-
 #JavaScript
+
+##Apprentice
+
+###Language Basics
+
+* [Completed Codecademy course](https://www.codecademy.com/lagomen)
