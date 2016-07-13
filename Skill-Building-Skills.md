@@ -21,6 +21,10 @@ The following is a list of my skills in different areas.  Click on the links to 
 * [Edit/Optimize SVG](https://beta.familysearch.org/ask/consultant2) (`fs:create` custom `<iron-icon>`)
 * [Everything else](https://intcreatorlds.github.io/svg.html)
 
+###Device Access
+
+* [Ambient light and geolocation](https://intcreatorlds.github.io/access.html)
+
 #CSS
 
 #JavaScript
