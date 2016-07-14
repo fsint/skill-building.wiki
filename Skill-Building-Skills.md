@@ -32,3 +32,7 @@ The following is a list of my skills in different areas.  Click on the links to 
 ###Language Basics
 
 * [Completed Codecademy course](https://www.codecademy.com/lagomen)
+
+###Common Pitfalls
+
+* [[Notes from readings|JavaScript Apprentice: Common Pitfalls]]
