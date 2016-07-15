@@ -22,3 +22,12 @@ This page holds the highlights of what I learned while studying this topic.
 
 ###Type Checking
 
+* `Object.prototype.toString.call([value]);` is more descriptive than `typeof [value]`
+
+###Type Conversion
+
+* `typeof` can also be used like so: `typeof([value])`
+
+###JavaScript Semicolon Insertion
+
+* It's probably best just to insert semicolons yourself rather than try to take advantage of all the rules (but know the rules anyway because they can bite you even if you do use semicolons a lot)
