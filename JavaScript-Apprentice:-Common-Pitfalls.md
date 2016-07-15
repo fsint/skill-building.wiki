@@ -1,4 +1,4 @@
-This page holds the highlights of what I learned while studying this topic.
+This page contains the highlights of what I learned while studying this topic.
 
 ###The Awful Parts
 
