@@ -36,3 +36,7 @@ The following is a list of my skills in different areas.  Click on the links to 
 ###Common Pitfalls
 
 * [[Notes from readings|JavaScript Apprentice: Common Pitfalls]]
+
+###Essential Patterns
+
+* [[Notes from readings|JavaScript Apprentice: Essential Patterns]]
