@@ -2,7 +2,8 @@ This page contains the highlights of what I learned while studying this topic.
 
 ###Constructor Pattern
 
-* Use `[Constructor name].prototype.[Function name]` to define functions rather than a method inside the constructor (this allows the method to be shared between objects created with that constructor)
+* Use `[Constructor name].prototype.[Function name]` to define functions rather than a method inside the constructor (this allows the method to be instantiated once overall rather than once for each instance of the object)
+* Use `[Constructor name].prototype.[Function name] = function() { ... }` rather than `[Constructor name].prototype = { function() { ... }` to avoid overwriting the existing prototype
 
 ###Singleton Pattern
 
