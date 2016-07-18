@@ -40,3 +40,7 @@ The following is a list of my skills in different areas.  Click on the links to 
 ###Essential Patterns
 
 * [[Notes from readings|JavaScript Apprentice: Essential Patterns]]
+
+###Module Formats
+
+* [[Notes from readings|JavaScript Apprentice: Module Formats]]
