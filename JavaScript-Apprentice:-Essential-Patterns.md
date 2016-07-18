@@ -13,7 +13,8 @@ This page contains the highlights of what I learned while studying this topic.
 
 ###Facade Pattern
 
-
+* Facades allow complicated implementation details to be hidden behind simple commands (jQuery does this a lot)
+* Facades can be combined with other patterns, such as the module pattern.
 
 ###Module Pattern
 
