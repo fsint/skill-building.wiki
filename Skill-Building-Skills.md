@@ -44,3 +44,7 @@ The following is a list of my skills in different areas.  Click on the links to 
 ###Module Formats
 
 * [[Notes from readings|JavaScript Apprentice: Module Formats]]
+
+###Debugging
+
+* Completed debugging activity in Chrome and Firefox
