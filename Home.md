@@ -13,17 +13,17 @@ The following is a list of my skills in different areas.  Click on the links to 
 
 ###Picture Element and `scrset`
 
-* [Creative project](https://intcreatorlds.github.io/picture.html)
+* [Creative project](https://intcreatorlds.github.io/html/apprentice/picture.html)
 
 ###SVG
 
 * [Inline SVG](https://beta.familysearch.org/ask/consultant2) (Create and view a lesson plan)
 * [Edit/Optimize SVG](https://beta.familysearch.org/ask/consultant2) (`fs:create` custom `<iron-icon>`)
-* [Everything else](https://intcreatorlds.github.io/svg.html)
+* [Everything else](https://intcreatorlds.github.io/html/apprentice/svg.html)
 
 ###Device Access
 
-* [Ambient light and geolocation](https://intcreatorlds.github.io/access.html)
+* [Ambient light and geolocation](https://intcreatorlds.github.io/javascript/apprentice/access.html)
 
 #JavaScript
 
@@ -48,3 +48,12 @@ The following is a list of my skills in different areas.  Click on the links to 
 ###Debugging
 
 * Completed debugging activity in Chrome and Firefox
+
+#Web Components
+
+##Apprentice
+
+###Shadow DOM
+
+* [Creation of Shadow Roots](https://intcreatorlds.github.io/web-components/apprentice/shadow-dom.html)
+* [Stylistic and JavaScript isolation](https://beta.intcreator.com)
