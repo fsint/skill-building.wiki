@@ -56,4 +56,4 @@ The following is a list of my skills in different areas.  Click on the links to 
 ###Shadow DOM
 
 * [Creation of Shadow Roots](https://intcreatorlds.github.io/web-components/apprentice/shadow-dom.html)
-* [Stylistic and JavaScript isolation](https://beta.intcreator.com)
+* [Stylistic and JavaScript isolation](https://intcreator-1551e.firebaseapp.com/)
