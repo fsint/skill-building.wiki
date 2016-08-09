@@ -59,6 +59,8 @@ The following is a list of my skills in different areas.  Click on the links to 
 
 ###HTML Imports
 
+* [Creative Project](https://intcreatorlds.github.io/web-components/apprentice/html-imports.html)
+
 ###Template Element
 
 ###Custom Elements
