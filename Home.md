@@ -62,5 +62,3 @@ The following is a list of my skills in different areas.  Click on the links to 
 ###Template Element
 
 ###Custom Elements
-
-* [Creative Project](https://intcreator-1551e.firebaseapp.com/)
