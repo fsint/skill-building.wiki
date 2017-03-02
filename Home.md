@@ -13,17 +13,17 @@ The following is a list of my skills in different areas.  Click on the links to 
 
 ###Picture Element and `scrset`
 
-* [Creative project](https://intcreatorlds.github.io/html/apprentice/picture)
+* [Creative project](https://fsint.github.io/html/apprentice/picture)
 
 ###SVG
 
 * [Inline SVG](https://beta.familysearch.org/ask/consultant2) (Create and view a lesson plan)
 * [Edit/Optimize SVG](https://beta.familysearch.org/ask/consultant2) (`fs:create` custom `<iron-icon>`)
-* [Everything else](https://intcreatorlds.github.io/html/apprentice/svg)
+* [Everything else](https://fsint.github.io/html/apprentice/svg)
 
 ###Device Access
 
-* [Ambient light and geolocation](https://intcreatorlds.github.io/javascript/apprentice/access)
+* [Ambient light and geolocation](https://fsint.github.io/javascript/apprentice/access)
 
 #JavaScript
 
@@ -55,16 +55,16 @@ The following is a list of my skills in different areas.  Click on the links to 
 
 ###Shadow DOM
 
-* [Creative Project](https://intcreatorlds.github.io/web-components/apprentice/shadow-dom)
+* [Creative Project](https://fsint.github.io/web-components/apprentice/shadow-dom)
 
 ###HTML Imports
 
-* [Creative Project](https://intcreatorlds.github.io/web-components/apprentice/html-imports)
+* [Creative Project](https://fsint.github.io/web-components/apprentice/html-imports)
 
 ###Template Element
 
-* [Creative Project](https://intcreatorlds.github.io/web-components/apprentice/template-element)
+* [Creative Project](https://fsint.github.io/web-components/apprentice/template-element)
 
 ###Custom Elements
 
-* [Creative Project](https://intcreatorlds.github.io/web-components/apprentice/custom-element)
+* [Creative Project](https://fsint.github.io/web-components/apprentice/custom-element)
